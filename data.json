@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-11-28T09:41:58.994221",
+  "last_updated": "2026-11-28T17:54:31.157773",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Red Wings vymenili svojho bývalého kapitána Dylana Larkina do Canadiens za balík aktív."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
