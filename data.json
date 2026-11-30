@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-11-29T21:05:40.047536",
+  "last_updated": "2026-11-30T02:49:49.349784",
   "trades": [
+    {
+      "date": "2026-10-24",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Štyroch hráčov, dve draftové voľby",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "Jets poslali hviezdneho brankára Devils výmenou za štyroch hráčov a dve draftové voľby."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Zisk (presný obsah nešpecifikovaný, zrejme draftové voľby/hráči)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings, Detroitu zostal značný zisk."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
