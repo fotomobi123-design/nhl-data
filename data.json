@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-11-30T12:49:34.529034",
+  "last_updated": "2026-12-01T03:28:19.376513",
   "trades": [
+    {
+      "date": "2026-10-24",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Štyria hráči a dva draftové výbery",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "Winnipeg Jets poslali hviezdneho brankára Connor Hellebuycka do New Jersey Devils výmenou za štyroch hráčov a dva draftové výbery. Hellebuyckovi sa konečne splnilo želanie opustiť Winnipeg po tom, čo v offseason požiadal o výmenu."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Nič",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal Dylana Larkina od Detroit Red Wings výmenou za nešpecifikovaný balík majetku/výberov. Red Wings získali významný balík za svojho bývalého kapitána."
+    },
     {
       "date": "2026-10-24",
       "team1": "WPG",
