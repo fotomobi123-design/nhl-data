@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-01T03:28:19.376513",
+  "last_updated": "2026-12-01T21:48:06.208001",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "N/A",
+      "description_sk": "Montreal Canadiens získali Dylana Larkina, bývalého kapitána Detroit Red Wings, výmenou za nešpecifikovaný balík protihodnoty."
+    },
     {
       "date": "2026-10-24",
       "team1": "WPG",
@@ -14187,6 +14195,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena; mimo hry minimálne štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
