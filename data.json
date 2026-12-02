@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-01T21:48:06.208001",
+  "last_updated": "2026-12-02T17:11:05.022409",
   "trades": [
+    {
+      "date": "2026-10-24",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Štyria hráči a dve draftové voľby",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "Winnipeg poslal hviezdneho brankára Connora Hellebuycka do New Jersey Devils výmenou za štyroch hráčov a dve draftové voľby."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neuvádzaní hráči (balík za Dylana Larkina)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina výmenou za veľký balík hráčov a draftových volieb."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
@@ -14195,6 +14211,18 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba the absence minimálne štyri mesiace"
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, kvôli ktorému vynechá tri mesiace"
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
