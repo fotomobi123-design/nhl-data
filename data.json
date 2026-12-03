@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-02T17:11:05.022409",
+  "last_updated": "2026-12-03T18:58:38.900108",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "NJD",
+      "team2": "WPG",
+      "player_team1_received": "Connor Hellebuyck",
+      "player_team2_received": "Neznámy balík",
+      "description_sk": "New Jersey získalo brankára Connora Hellebuycka."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznámy balík hráčov/výberov",
+      "description_sk": "Montreal získal útočníka Dylana Larkina z Detroitu výmenou za veľký balík."
+    },
     {
       "date": "2026-10-24",
       "team1": "WPG",
@@ -14211,6 +14227,18 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba absencie minimálne štyri mesiace."
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, kvôli ktorému vynechá tri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
