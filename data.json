@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-04T09:52:22.483853",
+  "last_updated": "2026-12-04T18:37:13.919164",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Neznáme kompenzácie",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "New Jersey získalo brankára Connora Hellebuycka z Winnipegu, čím sa zaradilo medzi kandidátov na Stanley Cup."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neznámy balík hráčov/výberov",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina výmenou za výrazný balík hráčov a výberov."
+    },
     {
       "date": "2026-10-28",
       "team1": "WPG",
@@ -14243,6 +14259,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba liečby sú najmenej štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
