@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-05T09:39:22.324770",
+  "last_updated": "2026-12-05T18:34:28.917120",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Neupresnené",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "New Jersey získalo brankársku legendu Connora Hellebuycka z Winnipegu."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neupresnené (balík za hráča)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina výmenou za veľký balík hráčov/volieb."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
@@ -14283,6 +14299,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, kvôli ktorému bude mimo hry minimálne štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
