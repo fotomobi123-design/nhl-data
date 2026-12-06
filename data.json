@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-06T00:43:23.581190",
+  "last_updated": "2026-12-06T08:27:41.826343",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "NJD",
+      "team2": "WPG",
+      "player_team1_received": "Connor Hellebuyck",
+      "player_team2_received": "Neznámy balík",
+      "description_sk": "New Jersey získalo brankársku hviezdu Connora Hellebuycka z Winnipegu."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neznámy balík (výmena za D. Larkina)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina výmenou za veľký balík hráčov a výberov."
+    },
     {
       "date": "2026-10-28",
       "team1": "WPG",
