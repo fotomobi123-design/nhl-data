@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-05T18:34:28.917120",
+  "last_updated": "2026-12-06T00:43:23.581190",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Neznámy balík",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "Connor Hellebuyck prestúpil do New Jersey Devils, čím sa tím zaradil medzi kandidátov na Stanley Cup."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neznámy balík hráčov/výberov",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina vo veľkej výmene."
+    },
     {
       "date": "2026-10-28",
       "team1": "WPG",
@@ -14299,6 +14315,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba the absence sú minimálne štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
