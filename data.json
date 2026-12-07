@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-06T23:30:28.692518",
+  "last_updated": "2026-12-07T05:44:48.409838",
   "trades": [
+    {
+      "date": "2026-10-28",
+      "team1": "WPG",
+      "team2": "NJD",
+      "player_team1_received": "Nešpecifikovaná protihodnota",
+      "player_team2_received": "Connor Hellebuyck",
+      "description_sk": "Connor Hellebuyck prestúpil do New Jersey Devils, čím sa Devils zaradili medzi kandidátov na Stanley Cup."
+    },
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Nešpecifikovaná protihodnota (balík hráčov/výberov)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Dylan Larkin bol vymenený do Montrealu Canadiens v rámci veľkej výmeny (blockbuster deal), pričom Detroit získal zaujímavý balík."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
