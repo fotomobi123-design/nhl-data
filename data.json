@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-11T00:28:41.186055",
+  "last_updated": "2026-12-11T15:35:53.733115",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznáme (balík hráčov/výberov)",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina výmenou, v ktorej Detroit dostal výrazný balík hráčov a volieb v drafte."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
