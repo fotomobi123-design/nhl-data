@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-13T11:13:21.732288",
+  "last_updated": "2026-12-14T02:34:43.804550",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznáme (balík hráčov/výberov)",
+      "description_sk": "Montreal získal útočníka Dylana Larkina z Detroitu výmenou za významný balík hráčov a výberov."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
@@ -14411,6 +14419,18 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba absencie sú minimálne čtyri mesiace."
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, predpokladaná doba absencie sú tri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
