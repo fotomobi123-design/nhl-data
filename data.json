@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-17T06:21:52.141468",
+  "last_updated": "2026-12-17T13:36:25.554364",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "nezverejnené v texte (balík hráčov/výberov)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Detroit získal poriadny balík výmenou za svojho bývalého kapitána Dylana Larkina, ktorého získal Montreal."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
@@ -14459,6 +14467,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba nútenej pauzy sú minimálne štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
