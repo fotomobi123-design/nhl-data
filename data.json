@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:37:04.347647",
+  "last_updated": "2026-12-18T19:26:26.650131",
   "trades": [
     {
       "date": "2026-11-23",
@@ -14491,6 +14491,18 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, mimo hry na minimálne štyri mesiace."
+    },
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, mimo hry na tri mesiace."
+    },
     {
       "date": "2026-12-02",
       "player": "Nathan MacKinnon",
