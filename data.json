@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-17T22:38:18.000961",
+  "last_updated": "2026-12-18T01:54:00.288350",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznámy balík hráčov/výberov",
+      "description_sk": "Montreal získal kapitána Detroitu Dylana Larkina vo veľkej výmene."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
@@ -14475,6 +14483,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, kvôli ktorému bude chýbať tri mesiace."
+    },
     {
       "date": "2026-12-02",
       "player": "Nathan MacKinnon",
