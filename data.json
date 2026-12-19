@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-19T20:47:38.238618",
+  "last_updated": "2026-12-19T23:41:06.845125",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neznámi hráči/balík (Habs haul)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Dylan Larkin bol vymenený do Montrealu výmenou za hráčov a kompenzácie (balík)."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
