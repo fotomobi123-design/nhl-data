@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-19T01:55:22.483849",
+  "last_updated": "2026-12-19T07:19:20.085259",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Nešpecifikovaný balík (hráči/výbery)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina v rámci veľkej výmeny (blockbustera) výmenou za balík hráčov a volieb."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
@@ -14499,6 +14507,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, kvôli ktorému bude mimo hry minimálne štyri mesiace"
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
