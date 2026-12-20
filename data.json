@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-19T23:41:06.845125",
+  "last_updated": "2026-12-20T03:14:42.402695",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznáme (balík hráčov)",
+      "description_sk": "Montreal získal útočníka Dylan Larkina z Detroitu výmenou za viacero hráčov/výberov."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
