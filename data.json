@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-22T00:55:08.782824",
+  "last_updated": "2026-12-22T07:14:29.939712",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Balík hráčov/výberov",
+      "description_sk": "Montreal získal kapitána Detroitu Dylana Larkina výmenou, v ktorej Detroit obdržal hodnotný balík."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
