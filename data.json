@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-22T20:56:27.817014",
+  "last_updated": "2026-12-23T00:59:24.789065",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "DET",
+      "team2": "MTL",
+      "player_team1_received": "Neznámy balík hráčov (výmena za Dylana Larkina)",
+      "player_team2_received": "Dylan Larkin",
+      "description_sk": "Dylan Larkin bol vymenený do Montrealu v rámci veľkej výmeny, pričom Detroit získal zodpovedajúci hráčsky balík."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
