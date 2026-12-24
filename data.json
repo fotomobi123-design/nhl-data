@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-23T20:22:48.267302",
+  "last_updated": "2026-12-24T00:36:13.530804",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Hráči/Voľby (balík pre Red Wings)",
+      "description_sk": "Montreal získal útočníka Dylana Larkina z Detroitu výmenou za veľký balík hráčov a volieb."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
