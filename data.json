@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-24T06:57:59.684176",
+  "last_updated": "2026-12-24T14:40:50.338089",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Balík hráčov a výberov (nepomenovaný v texte)",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina v rámci veľkej výmeny (blockbuster trade)."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
@@ -14635,6 +14643,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Zranenie, kvôli ktorému chýba tri mesiace"
+    },
     {
       "date": "2026-12-02",
       "player": "Nathan MacKinnon",
