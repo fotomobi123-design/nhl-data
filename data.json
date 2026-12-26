@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-26T18:35:26.979031",
+  "last_updated": "2026-12-26T22:34:46.093498",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Neznáme (balík hráčov/výberov)",
+      "description_sk": "Montreal získal bývalého kapitána Red Wings Dylana Larkina vo veľkej výmene výmenou za balík hráčov a výberov."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
