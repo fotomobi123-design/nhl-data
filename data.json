@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-28T00:29:28.959192",
+  "last_updated": "2026-12-28T07:15:22.915865",
   "trades": [
+    {
+      "date": "2026-11-23",
+      "team1": "MTL",
+      "team2": "DET",
+      "player_team1_received": "Dylan Larkin",
+      "player_team2_received": "Balík hráčov/výberov (nie je špecifikované)",
+      "description_sk": "Montreal získal Dylan Larkin z Detroidu výmenou."
+    },
     {
       "date": "2026-11-23",
       "team1": "MTL",
