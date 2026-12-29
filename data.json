@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:02:34.347679",
+  "last_updated": "2026-12-29T22:46:11.121778",
   "trades": [
     {
       "date": "2026-11-23",
@@ -14723,6 +14723,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, predpokladaná doba dĺžky absencie sú najmenej štyri mesiace."
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
