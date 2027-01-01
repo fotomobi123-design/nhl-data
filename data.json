@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T09:31:15.339952",
+  "last_updated": "2027-01-01T17:52:49.443976",
   "trades": [
     {
       "date": "2026-11-23",
@@ -14755,6 +14755,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-12-02",
+      "player": "Nathan MacKinnon",
+      "team": "COL",
+      "injury_type_sk": "Neznáme zranenie, absencia na tri mesiace"
+    },
     {
       "date": "2026-11-24",
       "player": "Connor Bedard",
