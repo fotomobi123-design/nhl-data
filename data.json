@@ -1,6 +1,14 @@
 {
-  "last_updated": "2027-01-01T23:08:08.879702",
+  "last_updated": "2027-01-02T03:35:20.995020",
   "trades": [
+    {
+      "date": "2026-12-30",
+      "team1": "TBL",
+      "team2": "N/A",
+      "player_team1_received": "N/A",
+      "player_team2_received": "N/A",
+      "description_sk": "Nikita Kučerov požiadal o výmenu skôr v priebehu sezóny a Tampa Bay Lightning ho suspendovala bez nároku na mzdu, zatiaľ čo tím hľadá vhodnú výmenu."
+    },
     {
       "date": "2026-11-23",
       "team1": "DET",
@@ -14755,6 +14763,12 @@
     }
   ],
   "injuries": [
+    {
+      "date": "2026-11-24",
+      "player": "Connor Bedard",
+      "team": "CHI",
+      "injury_type_sk": "Zranenie ramena, kvôli ktorému bude mimo hry najmenej štyri mesiace."
+    },
     {
       "date": "2026-12-02",
       "player": "Nathan MacKinnon",
